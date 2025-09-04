@@ -1,0 +1,5 @@
+{
+  "name": "AdClip Studio",
+  "description": "An application that uses Gemini Nano Banana to generate static product images from a base image and text prompts, and then uses Gemini Veo to create a dynamic 8-second video ad from a selected image.",
+  "requestFramePermissions": []
+}
